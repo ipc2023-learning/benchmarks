@@ -23,7 +23,6 @@
     (clear tile_0_2)
     (clear tile_1_1)
     (clear tile_1_2)
-    (clear tile_2_1)
     (up tile_1_1 tile_0_1 )
     (up tile_1_2 tile_0_2 )
     (up tile_2_1 tile_1_1 )
