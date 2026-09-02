@@ -25,3 +25,7 @@ pip install -e .
   doi          = {10.1002/aaai.12169},
 }
 ```
+
+## Fixes
+
+2026-09-02: Fix initial state for two copies of the same manually-created Floortile task.
